@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+finviz_window.json
+finviz_page_debug.html
+Finviz_Tickers_*.json

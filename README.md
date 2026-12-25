@@ -96,7 +96,7 @@ cp .env.example .env
 ### Run
 
 ```bash
-python finviz_scraper.py
+python Finviz_Scraper_Github.py
 ```
 
 The app auto-logs in to Finviz and begins scraping on startup.
